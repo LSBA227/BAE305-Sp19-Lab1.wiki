@@ -17,7 +17,7 @@ A generic DMM, a Fluke DMM, and a dedicated capacitance meter were used for test
 We tested the system to get our results by checking the accuracy of the readings on the machines with the multimeters by connecting the probes to the outputs on the machines.
 # Test Results
 Results are found in these images:
-![](file:///C:/Users/Lukas/Documents/BAE301/Doc1.pdf)
-![](file:///C:/Users/Lukas/Downloads/Scan%20Jan%2014,%202019.pdf)
+![](file:///C:/Users/Lukas/Documents/EE305/Scan%20Jan%2014,%202019.pdf)
+
 # Discussion
 Based on the results we achieved from various tests and by the baselines set by manufacturer ratings, it can be assumed that each piece of equipment was accurate. This is proven by the fact that there was small variation in the results, being less than 10% in dispersion.
